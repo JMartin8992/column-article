@@ -52,3 +52,31 @@ aside {
     padding: 20px;
     border-radius: 12px;
 }
+aside section {
+    padding: 20px;
+    border: 2px solid whitesmoke;
+    margin: 30px;
+    border-radius: 12px;
+}
+.quick-facts {
+    color: 0;
+}
+.authors {
+    border: 0;
+}
+@media (max-width: 750px) {
+    main {
+        flex-direction: column;
+        max-width: 400px;
+        width: 100%;
+        flex-wrap: wrap;
+        margin: 0 auto;
+    }
+    article {
+        width: 100%;
+    }
+    aside {
+        width: 100%;
+    }
+
+}
